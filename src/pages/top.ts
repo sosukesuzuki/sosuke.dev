@@ -1,11 +1,12 @@
 import type { Post } from "../content.ts";
-import { escapeHtml, formatMonthDay } from "../utils.ts";
+import { escapeHtml, formatIsoDate, formatMonthDay } from "../utils.ts";
 import { layout, SITE_TITLE } from "./layout.ts";
 
 function renderPost(post: Post): string {
-  return `<h3 class="blog-post-item">
-    <a href="${post.url}"><span class="date">${formatMonthDay(post.date)}</span>${escapeHtml(post.title)}</a>
-  </h3>`;
+  return `<li>
+    <a href="${post.url}">${escapeHtml(post.title)}</a>
+    <time class="label" datetime="${formatIsoDate(post.date)}">${formatMonthDay(post.date)}</time>
+  </li>`;
 }
 
 /** @param posts newest first */
@@ -14,24 +15,19 @@ export function topPage(posts: Post[]): string {
   return layout({
     url: "/",
     title: SITE_TITLE,
-    styles: ["/styles/top.css"],
-    content: `<div>
-      <div class="profile">
-        <img src="/img/logo.jpeg" alt="sosukesuzuki">
-        <div>
-          <a href="/about">
-            <h2>Sosuke Suzuki</h2>
-          </a>
-          <p>輝く明日へ　タコパワー</p>
-        </div>
-      </div>
+    content: `<div class="profile">
+      <img src="/img/large-logo.jpeg" width="80" height="80" alt="">
       <div>
-        ${Array.from(
-          postsByYear,
-          ([year, posts]) => `<h2>${year}</h2>
-          ${posts.map(renderPost).join("\n")}`,
-        ).join("\n")}
+        <h1>Sosuke Suzuki</h1>
+        <p>輝く明日へ　タコパワー</p>
       </div>
-    </div>`,
+    </div>
+    ${Array.from(
+      postsByYear,
+      ([year, posts]) => `<section class="section">
+        <h2>${year}</h2>
+        <ul class="post-list">${posts.map(renderPost).join("\n")}</ul>
+      </section>`,
+    ).join("\n")}`,
   });
 }

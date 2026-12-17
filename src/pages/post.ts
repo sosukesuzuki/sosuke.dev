@@ -1,17 +1,21 @@
 import type { Post } from "../content.ts";
-import { escapeHtml, formatLongDate } from "../utils.ts";
+import { escapeHtml, formatDate, formatIsoDate } from "../utils.ts";
 import { layout } from "./layout.ts";
 
-export function postPage(post: Post): string {
+/** @param series HTML shown below the title */
+export function postPage(post: Post, series?: string): string {
   return layout({
     url: post.url,
     title: post.title,
     description: post.description,
     styles: ["/styles/post.css"],
-    content: `<p class="date-text">${formatLongDate(post.date)}</p>
-    <div class="post">
-      <h1>${escapeHtml(post.title)}</h1>
-      <div>${post.html}</div>
-    </div>`,
+    content: `<article class="post">
+      <time class="post-date" datetime="${formatIsoDate(post.date)}">${formatDate(post.date)}</time>
+      <div>
+        <h1 class="post-title">${escapeHtml(post.title)}</h1>
+        ${series ? `<p class="post-series">${series}</p>` : ""}
+      </div>
+      <div class="post-body">${post.html}</div>
+    </article>`,
   });
 }

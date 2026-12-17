@@ -8,7 +8,8 @@ interface LayoutProps {
   url: string;
   title: string;
   description?: string;
-  styles: string[];
+  lang?: string;
+  styles?: string[];
   content: string;
 }
 
@@ -17,7 +18,7 @@ export function layout(props: LayoutProps): string {
   const description = escapeHtml(props.description ?? SITE_DESCRIPTION);
   const absoluteUrl = `${SITE_URL}${props.url}`;
   return /* HTML */ `<!doctype html>
-    <html lang="ja">
+    <html lang="${props.lang ?? "ja"}">
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -25,7 +26,7 @@ export function layout(props: LayoutProps): string {
         <link rel="shortcut icon" href="/img/favicon.ico" />
         <title>${title}</title>
 
-        ${["/styles/styles.css", ...props.styles]
+        ${["/styles/styles.css", ...(props.styles ?? [])]
           .map((href) => `<link rel="stylesheet" href="${href}" />`)
           .join("\n")}
 
@@ -53,30 +54,18 @@ export function layout(props: LayoutProps): string {
         />
       </head>
       <body>
-        <header>
-          <h1><a href="/">${SITE_TITLE}</a></h1>
-          <div class="icons">
-            <a href="https://github.com/sosukesuzuki">
-              <img
-                src="/img/github-icon.png"
-                class="icon github-icon"
-                width="30"
-                height="30"
-              />
-            </a>
-            <a href="https://twitter.com/__sosukesuzuki">
-              <img
-                src="/img/twitter-icon.png"
-                class="icon twitter-icon"
-                width="50"
-                height="50"
-              />
-            </a>
-          </div>
+        <header class="site-header">
+          <a class="site-title" href="/">${SITE_TITLE}</a>
+          <nav class="site-nav">
+            <a href="/about/">About</a>
+            <a href="https://github.com/sosukesuzuki">GitHub</a>
+            <a href="https://twitter.com/__sosukesuzuki">Twitter</a>
+          </nav>
         </header>
         <main>${props.content}</main>
-        <footer>
+        <footer class="site-footer">
           <small>© ${new Date().getFullYear()} Sosuke Suzuki</small>
+          <a href="/feed.xml">RSS</a>
         </footer>
       </body>
     </html>`;
