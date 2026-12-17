@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2020-12-24
 title: "2020年 OSS 活動振り返り"
-tags: post
 ---
 
 https://sosuke.dev をブログにしていたんですが、わけあってドメインを失効してしまったのでしばらくの間ははてなブログに書くことになりそうです。

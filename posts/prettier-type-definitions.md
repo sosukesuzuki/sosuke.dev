@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-02-24
 title: "DefinitelyTyped がつらいので Prettier の型定義を本体のリポジトリに移すことにした"
-tags: post
 ---
 
 つい先程、https://github.com/prettier/prettier/pull/14212 という Pull Request を `next` ブランチにマージした。

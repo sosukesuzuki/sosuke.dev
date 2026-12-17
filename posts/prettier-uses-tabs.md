@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-02-11
 title: "Prettierはデフォルトでインデントのためにタブを使うべきなのだろうか"
-tags: post
 ---
 
 Prettier がデフォルトでインデントのためにタブを使うべきかどうか、現時点での私の考えです。

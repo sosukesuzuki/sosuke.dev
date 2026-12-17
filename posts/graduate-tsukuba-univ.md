@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-04-06
 title: "筑波大学情報学群情報科学類を卒業した"
-tags: post
 ---
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">筑波大学情報学群情報科学類を卒業しました、6年かかったけど。</p>&mdash; sosuke (@__sosukesuzuki) <a href="https://twitter.com/__sosukesuzuki/status/1904405972174709197?ref_src=twsrc%5Etfw">March 25, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

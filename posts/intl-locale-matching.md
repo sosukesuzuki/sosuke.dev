@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-07-07
 title: "Intlにおけるロケール識別子のマッチング"
-tags: post
 ---
 
 この記事では `Intl.Segmenter` のような `Intl` の下に存在しているコンストラクタの中で `Intl.Locale` を除くものを「`Intl` のコンストラクタ」と呼ぶ。

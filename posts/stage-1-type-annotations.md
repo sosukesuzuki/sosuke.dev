@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2022-05-01
 title: "JS に TS のような型注釈を書ける Type Annotations プロポーザル"
-tags: post
 ---
 
 この記事では Type Annotations プロポーザルの概要とモチベーションについて説明する。

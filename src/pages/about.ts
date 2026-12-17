@@ -1,4 +1,15 @@
-const education = [
+import { layout } from "./layout.ts";
+
+interface Entry {
+  name: string;
+  url?: string;
+  role?: string;
+  period: string;
+  /** HTML */
+  description: string;
+}
+
+const education: Entry[] = [
   {
     name: "University of Tsukuba",
     period: "Apr 2019 – Mar 2025",
@@ -6,7 +17,7 @@ const education = [
   },
 ];
 
-const work = [
+const work: Entry[] = [
   {
     name: "Anthropic",
     url: "https://www.anthropic.com",
@@ -33,7 +44,7 @@ const work = [
   },
 ];
 
-const activities = [
+const activities: Entry[] = [
   {
     name: "WebKit",
     url: "https://webkit.org",
@@ -52,7 +63,7 @@ const activities = [
   },
 ];
 
-function renderEntries(entries) {
+function renderEntries(entries: Entry[]): string {
   return entries
     .map(
       (e) => `<li class="entry">
@@ -69,24 +80,19 @@ function renderEntries(entries) {
     .join("\n");
 }
 
-function renderSection(title, entries) {
+function renderSection(title: string, entries: Entry[]): string {
   return `<section class="about-section">
     <h2>${title}</h2>
     <ul class="entries">${renderEntries(entries)}</ul>
   </section>`;
 }
 
-module.exports = class {
-  data() {
-    return {
-      title: "About - sosukesuzuki.dev",
-      layout: "layout.11ty.js",
-      styles: ["/styles/about.css"],
-      permalink: "/about/",
-    };
-  }
-  render() {
-    return `<div class="about">
+export function aboutPage(): string {
+  return layout({
+    url: "/about/",
+    title: "About - sosukesuzuki.dev",
+    styles: ["/styles/about.css"],
+    content: `<div class="about">
       <div class="about-hero">
         <img src="/img/logo.jpeg" width="80" height="80" alt="sosukesuzuki logo">
         <div class="about-hero-body">
@@ -102,6 +108,6 @@ module.exports = class {
       ${renderSection("Work Experience", work)}
       ${renderSection("Activities", activities)}
       ${renderSection("Education", education)}
-    </div>`;
-  }
-};
+    </div>`,
+  });
+}

@@ -1,9 +1,7 @@
 ---
-layout: article-layout.11ty.js
 date: 2022-08-13
 title: "Babel が Flow から TypeScript に移行した"
 description: "JavaScript のトランスコンパイラである Babel のソースコードが Flow から TypeScript へと完全に移行した"
-tags: post
 ---
 
 先日 Babel のメンテナーとして知られる Nicolò Ribaudo 氏が次のツイートを投稿した。

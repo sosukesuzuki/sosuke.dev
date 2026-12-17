@@ -1,26 +1,21 @@
-function getDescription(data) {
-  if (data.description) {
-    return data.description;
-  } else if (data.page.url.startsWith("/posts")) {
-    return data.content
-      .replace(/.+<\/p>/, "")
-      .replace(/(<([^>]+)>)/gi, "")
-      .slice(0, 120);
-  } else {
-    return "Sosuke Suzuki's personal website";
-  }
+import { escapeHtml } from "../utils.ts";
+
+export const SITE_URL = "https://sosukesuzuki.dev";
+export const SITE_TITLE = "sosukesuzuki.dev";
+export const SITE_DESCRIPTION = "sosukesuzuki's personal website";
+
+interface LayoutProps {
+  url: string;
+  title: string;
+  description?: string;
+  styles: string[];
+  content: string;
 }
 
-exports.data = {
-  title: "sosukesuzuki.dev",
-  description: "sosukesuzuki's personal website",
-};
-
-exports.render = function (data) {
-  const description = getDescription(data);
-  const baseUrl = "https://sosukesuzuki.dev";
-  const absoluteUrl = data.page.url ? `${baseUrl}${data.page.url}` : baseUrl;
-  const year = new Date().getFullYear();
+export function layout(props: LayoutProps): string {
+  const title = escapeHtml(props.title);
+  const description = escapeHtml(props.description ?? SITE_DESCRIPTION);
+  const absoluteUrl = `${SITE_URL}${props.url}`;
   return /* HTML */ `<!doctype html>
     <html lang="ja">
       <head>
@@ -28,16 +23,11 @@ exports.render = function (data) {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <link rel="shortcut icon" href="/img/favicon.ico" />
-        <title>${data.title}</title>
+        <title>${title}</title>
 
-        <link rel="stylesheet" href="/styles/styles.css" />
-
-        ${Array.isArray(data.styles)
-          ? data.styles
-              .map((s) => `<link rel="stylesheet" href="${s}" />`)
-              .join("\n")
-          : ""}
-        ${data.css ? `<style>${data.css}</style>` : ""}
+        ${["/styles/styles.css", ...props.styles]
+          .map((href) => `<link rel="stylesheet" href="${href}" />`)
+          .join("\n")}
 
         <meta name="author" content="Sosuke Suzuki" />
 
@@ -47,30 +37,24 @@ exports.render = function (data) {
         <meta name="twitter:site" content="@__sosukesuzuki" />
         <meta name="twitter:url" content="${absoluteUrl}" />
         <meta name="twitter:description" content="${description}" />
-        <meta
-          name="twitter:image"
-          content="https://sosukesuzuki.dev/img/large-logo.jpeg"
-        />
+        <meta name="twitter:image" content="${SITE_URL}/img/large-logo.jpeg" />
 
         <meta property="og:type" content="article" />
         <meta property="og:url" content="${absoluteUrl}" />
-        <meta property="og:title" content="${data.title}" />
-        <meta property="og:site_name" content="sosukesuzuki.dev" />
+        <meta property="og:title" content="${title}" />
+        <meta property="og:site_name" content="${SITE_TITLE}" />
         <meta property="og:description" content="${description}" />
-        <meta
-          property="og:image"
-          content="https://sosukesuzuki.dev/img/large-logo.jpeg"
-        />
+        <meta property="og:image" content="${SITE_URL}/img/large-logo.jpeg" />
         <link
           rel="alternate"
           type="application/atom+xml"
           title="Atom Feed"
-          href="https://sosukesuzuki.dev/feed.xml"
+          href="${SITE_URL}/feed.xml"
         />
       </head>
       <body>
         <header>
-          <h1><a href="/">sosukesuzuki.dev</a></h1>
+          <h1><a href="/">${SITE_TITLE}</a></h1>
           <div class="icons">
             <a href="https://github.com/sosukesuzuki">
               <img
@@ -90,10 +74,10 @@ exports.render = function (data) {
             </a>
           </div>
         </header>
-        <main>${data.content}</main>
+        <main>${props.content}</main>
         <footer>
-          <small>© ${year} Sosuke Suzuki</small>
+          <small>© ${new Date().getFullYear()} Sosuke Suzuki</small>
         </footer>
       </body>
     </html>`;
-};
+}

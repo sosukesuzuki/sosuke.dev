@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-02-24
 title: "WebKitのReviewerになった"
-tags: post
 ---
 
 先日WebKitのReviewerになりました。担当はJavaScriptCoreです、WebCoreのことは何も知りません。

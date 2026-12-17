@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-09-22
 title: "GitHub Sponsors をはじめました"
-tags: post
 ---
 
 GitHub Sponsors をはじめました。

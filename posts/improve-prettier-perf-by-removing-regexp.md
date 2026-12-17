@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-05-27
 title: "フレームグラフを眺めて無駄な正規表現を消してPrettierのパフォーマンスをちょっとだけ改善する"
-tags: post
 ---
 
 最近、[Kohta Ito](https://twitter.com/koh110) さんのブログ記事 [0 から始める Node.js パフォーマンスチューニング](https://blog.koh.dev/2020-03-04-nodejs-performance/) を読みました。Kohta Ito さんは、[実践 Node.js 入門](https://gihyo.jp/book/2023/978-4-297-12956-9) という書籍を執筆されたことでも知られています。

@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2022-03-19
 title: "Prettier のサイズを減らすテクニック"
-tags: post
 description: "Tree Shaking に頼れない環境でバンドルサイズをへらす泥臭いテクニックです"
 ---
 

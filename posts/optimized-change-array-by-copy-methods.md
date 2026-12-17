@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-05-03
 title: "JSCのchange array by copy系メソッドを全部速くした"
-tags: post
 ---
 
 前に[Array.prototype.fillを高速化した件について書きました](https://sosukesuzuki.dev/posts/optimize-array-fill-in-cpp/)が、同じノリでchange array by copy系のメソッドを全部速くしてみたので紹介します。

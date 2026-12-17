@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-12-10
 title: "WebKit(JavaScriptCore)に100個のPull Requestがマージされた"
-tags: post
 ---
 
 今年の 2 月から WebKit の JavaScript 処理系である JavaScriptCore に Pull Request を投げ続けています。

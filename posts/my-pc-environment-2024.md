@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-06-05
 title: "プライベートでMac使うのやめた"
-tags: post
 ---
 
 最近、自分のプライベートの開発環境を大きく変えたので紹介する。

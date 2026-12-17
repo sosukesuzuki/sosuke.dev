@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-10-29
 title: "標準偏差さんとsksatのツイートから学ぶABI(Application Binary Interface)"
-tags: post
 ---
 
 セキュリティキャンプ24の探査機自作ゼミ参加者である標準偏差さんと、同ゼミの講師であるsksatのTwitter上でのやり取りが、ABIという概念について理解・説明するものとして大変良かったので、本人たちの許可を得た上でブログ記事としてまとめる。

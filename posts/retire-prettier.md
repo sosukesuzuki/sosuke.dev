@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2026-02-14
 title: "Prettierのメンテナーをやめる"
-tags: post
 ---
 
 2019年から続けてきたPrettierのメンテナーをやめることにした。

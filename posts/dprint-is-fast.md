@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2020-05-25
 title: "Deno に採用されたコードフォーマッター dprint が速い"
-tags: post
 ---
 
 Deno では以下のようにサブコマンドを実行することで、ソースコードのフォーマットをできます。

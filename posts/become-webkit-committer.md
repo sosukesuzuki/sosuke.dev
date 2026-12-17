@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-08-19
 title: "WebKitのコミッターになった"
-tags: post
 ---
 
 WebKitのcommitterになった。僕はAppleやIgaliaやSonyの従業員ではなく、完全に趣味である。

@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-10-22
 title: "VueFes Japan 2024の「次世代フロントエンドクロストーク」の感想ともっと聞きたかったこと"
-tags: post
 ---
 
 2024年10月19日に開催されたVueFes Japan 2024で、「次世代フロントエンドクロストーク」というイベントに出演した。このイベントは、Vueの作者であるEvan You、Oxcの作者であるBoshenの二人の海外ゲストに対して、BiomeのCore Contributorであるunvalleyさん、ESLint周りのエコシステムで活躍されているota-meshiさん、そしてPrettierのメンテナーである筆者(sosuke suzuki)が各々の立場から色々とコメントを挟みつつ、今後のフロントエンドツールチェインについて話していく、というものだった。通訳とモデレータはKiakingさんが行っていた。

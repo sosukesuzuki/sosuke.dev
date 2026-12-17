@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-05-02
 title: "JavaScript にイミュータブルな配列操作メソッドを導入するプロポーザルについて"
-tags: post
 ---
 
 この記事では、現在 Stage 1 のプロポーザル Change Array by copy について解説する。

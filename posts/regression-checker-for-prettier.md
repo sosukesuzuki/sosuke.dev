@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2020-10-05
 title: "GitHub Actions で Prettier がバグってないか確認する"
-tags: post
 ---
 
 ## 背景

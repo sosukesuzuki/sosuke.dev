@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-08-09
 title: "WebKitにWasm Type Reflection API（の一部）を実装してみた"
-tags: post
 ---
 
 WebAssembly Type Reflection JavaScript APIの一部をWebKitに実装したので紹介します。

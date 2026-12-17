@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-08-21
 title: "Bunに入社した"
-tags: post
 ---
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Sosuke is one of JavaScriptCore’s most prolific contributors, and will help us make JavaScript faster and Bun more compatible with Node <a href="https://t.co/G1BKUophlO">https://t.co/G1BKUophlO</a></p>&mdash; Jarred Sumner (@jarredsumner) <a href="https://twitter.com/jarredsumner/status/1957406750329442771?ref_src=twsrc%5Etfw">August 18, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

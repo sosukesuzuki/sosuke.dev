@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-07-06
 title: "JavaScript の Class Static Blocks について"
-tags: post
 ---
 
 この記事では現在 Stage 3 の [Class Static Blocks](https://github.com/tc39/proposal-class-static-block) について解説する。
