@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-11-24
 title: "[JSConf JP 2024 感想] Unicode 15.1でU+200CとU+2004がID_Continueに入ったことによってECMAScriptがちょっと更新されていたことに気がついた"
-tags: post
 ---
 
 JSConf JP 2024 の [Yuji Sugiura](https://x.com/leaysgur) さんの発表 [「30 Minutes to Understand All of `RegExp` Syntax」](https://leaysgur.github.io/slides/jsconf_jp-2024/) を現地で聞いた。発表で気になったことがあったので、発表の直後に Sugiura さんに直接聞きにいった。

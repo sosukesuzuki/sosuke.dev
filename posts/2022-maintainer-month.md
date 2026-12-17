@@ -1,9 +1,7 @@
 ---
-layout: article-layout.11ty.js
 date: 2022-06-28
 title: "オープンソースをメンテするときに自分が考えていること"
 description: "日常的にオープンソースのプロジェクトをメンテナンスするときに考えていること"
-tags: post
 ---
 
 [@azu](https://github.com/azu) さんのブログ記事 [Maintainer Month: オープンソースをメンテナンスするコツ](https://efcl.info/2022/06/27/maintenance-open-source/) を読んで GitHub が [Maintainer Month](https://maintainermonth.github.com/) というイベントを主催していることを知りました。

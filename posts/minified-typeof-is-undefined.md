@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-08-31
 title: "typeof x > 'u' は typeof x === 'undefined' より小さいけど遅い"
-tags: post
 ---
 
 こないだuhyoさんがこういうツイートをしていた。

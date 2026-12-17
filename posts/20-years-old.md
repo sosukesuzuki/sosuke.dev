@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-03-02
 title: "20 歳になった"
-tags: post
 ---
 
 2001 年 03 月 01 日に生まれたので、昨日 2021 年 03 月 01 日に 20 歳になりました。

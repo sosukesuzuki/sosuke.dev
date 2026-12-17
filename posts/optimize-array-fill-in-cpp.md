@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-03-05
 title: "低レベルメモリ操作によってJavaScriptCoreのArray.prototype.fillを最適化した"
-tags: post
 ---
 
 この記事はJavaScriptCore（以降JSCと呼びます）において`Array.prototype.fill`を最適化したパッチについて説明するものです。[該当のパッチ](https://commits.webkit.org/287215@main)は2024年12月に[WebKit](https://github.com/webkit/webkit)のmainブランチにマージされました。

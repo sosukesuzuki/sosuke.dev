@@ -1,0 +1,6 @@
+[build]
+  command = "bun install --frozen-lockfile && bun run build"
+  publish = "_site"
+
+[build.environment]
+  BUN_VERSION = "1.4.5"

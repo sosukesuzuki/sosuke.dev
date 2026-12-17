@@ -1,9 +1,7 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-07-26
 title: "Prettier 3.0 をリリースしました"
 description: "Prettier 3.0 の主要な変更の紹介"
-tags: post
 ---
 
 2023 年 7 月 5 日に Prettier 3.0 をリリースしました。Prettier 2.0 がリリースされたのが 2020 年 3 月 21 日だったので、実に 3 年以上ぶりのメジャーアップデートとなります。

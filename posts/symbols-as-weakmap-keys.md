@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-04-28
 title: "JavaScript の Symbols as WeakMap keys について"
-tags: post
 ---
 
 この記事では現在 Stage 2 の Symbols as WeakMap keys 提案について解説する。

@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-02-13
 title: "はじめて自分で作ったリポジトリを OSS の Organization に移管した"
-tags: post
 ---
 
 [過去のブログ記事](https://sosukesuzuki.dev/posts/regression-checker-for-prettier/)で紹介した [prettier-regression-testing](https://github.com/prettier/prettier-regression-testing) というツールを [Prettier Organization](https://github.com/prettier) に移管した。

@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-05-23
 title: "Node.js の import.meta.resolve について"
-tags: post
 ---
 
 先日 import.meta について調査して人に話す機会があり HTML(Web) と Node.js の各ホストの import.meta がどのようなオブジェクトを返すのかを調査していた。そのときは、「HTML でも Node.js でも `import.meta.url` だけが生えていて〜〜」という話をしてしまった。

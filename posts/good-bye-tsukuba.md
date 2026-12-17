@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2025-12-04
 title: "さらば、つくば！"
-tags: post
 ---
 
 こんにちは、coins19のSosuke Suzukiです。coinsアドカレの4日目が空いてたので突っ込みました。

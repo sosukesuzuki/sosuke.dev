@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-03-26
 title: "ECMAScript の Set Methods プロポーザル"
-tags: post
 ---
 
 ECMAScript の Set にいくつかのメソッドを追加する Set Methods プロポーザルについて解説する。

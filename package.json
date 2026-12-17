@@ -1,24 +1,26 @@
 {
   "name": "sosuke.dev",
   "version": "1.0.0",
+  "private": true,
+  "type": "module",
   "repository": "ssh://git@github.com/sosukesuzuki/sosuke.dev",
   "license": "MIT",
   "author": "Sosuke Suzuki <aosukeke@gmail.com>",
-  "main": "index.js",
   "scripts": {
-    "build": "eleventy",
-    "dev": "NODE_ENV=development eleventy --serve",
+    "dev": "bun --watch --no-clear-screen src/dev.ts",
+    "build": "bun src/build.ts",
+    "typecheck": "tsc",
     "format": "prettier -w ."
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1",
-    "@11ty/eleventy-plugin-rss": "^1.2.0",
-    "@11ty/eleventy-plugin-syntaxhighlight": "^3.0.1",
-    "@shikijs/markdown-it": "^1.6.2",
-    "date-fns": "^2.16.1",
-    "markdown-it": "^14.1.0",
-    "markdown-it-footnote": "^4.0.0",
-    "prettier": "^3.3.0",
-    "shiki": "^1.6.2"
+    "@shikijs/markdown-it": "^4.6.1",
+    "@types/bun": "^1.4.5",
+    "@types/markdown-it": "^14.2.0",
+    "@types/markdown-it-footnote": "^3.0.4",
+    "markdown-it": "^15.1.0",
+    "markdown-it-footnote": "^4.1.0",
+    "prettier": "^3.10.3",
+    "shiki": "^4.6.1",
+    "typescript": "^7.0.2"
   }
 }

@@ -1,5 +1,4 @@
 /node_modules
-/.cache
-/public
-package.json
 /_site
+package.json
+bun.lock

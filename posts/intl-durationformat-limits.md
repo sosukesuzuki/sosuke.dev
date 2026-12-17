@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-10-16
 title: "Intl.DurationFormatの最大値を規定する仕様について"
-tags: post
 ---
 
 この記事では、以下のトピックについて解説します。

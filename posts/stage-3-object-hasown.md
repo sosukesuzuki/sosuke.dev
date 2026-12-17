@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-07-02
 title: "JavaScript の Object.hasOwn について"
-tags: post
 ---
 
 この記事では、現在 Stage 3 の Object.hasOwn プロポーザルの概要や、経緯について解説する。

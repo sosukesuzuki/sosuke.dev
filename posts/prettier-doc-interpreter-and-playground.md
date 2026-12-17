@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2020-06-09
 title: "Prettier の中間表現 Doc をシュッと試せる JavaScript のサブセットを作ってブラウザで動かす"
-tags: post
 ---
 
 - https://github.com/sosukesuzuki/prettier-doc-interpreter

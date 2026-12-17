@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2024-08-12
 title: "文字列リテラルから不要なエスケープを取り除くのってリンターの責務かも"
-tags: post
 ---
 
 Prettier 3.3.3 は、文字列リテラルから不要なエスケープを取り除く。

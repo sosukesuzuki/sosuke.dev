@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2026-05-09
 title: "JavaScriptCoreのusing/await usingにおけるバイトコード生成の実装"
-tags: post
 ---
 
 この記事はJavaScriptCoreにおける `using` / `await using` 構文の実装について、特にバイトコードの生成に焦点をあてて解説するものです。

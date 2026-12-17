@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-03-22
 title: "TypeScript-ESLintから $500 いただきました"
-tags: post
 ---
 
 先日、[TypeScript-ESLint](https://typescript-eslint.io/)という OSS プロジェクトから \$500 いただきました。ちなみに筆者は TypeScript-ESLint のチームに所属しているわけではありません。

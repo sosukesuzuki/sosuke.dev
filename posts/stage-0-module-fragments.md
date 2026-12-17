@@ -1,8 +1,6 @@
 ---
-layout: article-layout.11ty.js
 date: 2021-02-28
 title: "JavaScript の Module Fragments について"
-tags: post
 ---
 
 現在 TC39 の 3 月のミーティングのアジェンダが GitHub にて公開されている([Link](https://github.com/tc39/agendas/blob/master/2021/03.md))。

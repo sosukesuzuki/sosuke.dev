@@ -1,6 +1,4 @@
 /node_modules
-/public
-/.cache
 /_site
 .env
 /.vscode

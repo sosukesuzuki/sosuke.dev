@@ -1,9 +1,7 @@
 ---
-layout: article-layout.11ty.js
 date: 2023-11-13
 title: "【翻訳】Prettier の新しい三項演算子のフォーマットを試してみてください"
 description: "Prettier 公式ブログの A curious case of the ternaries を許可を得て翻訳したものです"
-tags: post
 ---
 
 この記事は[Alex Rattray](https://github.com/rattrayalex)さんの [A curious case of the ternaries](https://prettier.io/blog/2023/11/13/curious-ternaries) を、本人の許可を得て翻訳したものです(タイトルは大幅に変えてしまっていますが)。
