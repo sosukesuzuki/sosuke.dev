@@ -81,7 +81,7 @@ function renderEntries(entries: Entry[]): string {
 }
 
 function renderSection(title: string, entries: Entry[]): string {
-  return `<section class="about-section">
+  return `<section class="section">
     <h2>${title}</h2>
     <ul class="entries">${renderEntries(entries)}</ul>
   </section>`;
@@ -91,11 +91,11 @@ export function aboutPage(): string {
   return layout({
     url: "/about/",
     title: "About - sosukesuzuki.dev",
+    lang: "en",
     styles: ["/styles/about.css"],
-    content: `<div class="about">
-      <div class="about-hero">
-        <img src="/img/logo.jpeg" width="80" height="80" alt="sosukesuzuki logo">
-        <div class="about-hero-body">
+    content: `<div class="profile">
+        <img src="/img/large-logo.jpeg" width="80" height="80" alt="">
+        <div>
           <h1>Sosuke Suzuki</h1>
           <ul class="about-links">
             <li><a href="mailto:aosukeke@gmail.com">aosukeke@gmail.com</a></li>
@@ -107,7 +107,6 @@ export function aboutPage(): string {
       </div>
       ${renderSection("Work Experience", work)}
       ${renderSection("Activities", activities)}
-      ${renderSection("Education", education)}
-    </div>`,
+      ${renderSection("Education", education)}`,
   });
 }
