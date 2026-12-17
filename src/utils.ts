@@ -16,3 +16,14 @@ export function formatIsoDate(date: Date): string {
 }
 
 export const escapeHtml = Bun.escapeHTML;
+
+/** Decodes the characters that `escapeHtml` and `Bun.markdown` escape. */
+export function unescapeHtml(html: string): string {
+  return html
+    .replaceAll("&lt;", "<")
+    .replaceAll("&gt;", ">")
+    .replaceAll("&quot;", '"')
+    .replaceAll("&#x27;", "'")
+    .replaceAll("&#39;", "'")
+    .replaceAll("&amp;", "&");
+}

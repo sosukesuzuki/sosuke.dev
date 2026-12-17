@@ -14,8 +14,7 @@ export interface Post {
 
 const FRONTMATTER = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/;
 
-// Highlighting dominates the build time, so the dev server only re-renders
-// the files whose source has changed.
+// The dev server only re-renders the files whose source has changed.
 const cache = new Map<string, { source: string; post: Post }>();
 
 function parsePost(path: string, url: string, source: string): Post {

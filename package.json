@@ -9,18 +9,11 @@
   "scripts": {
     "dev": "bun --watch --no-clear-screen src/dev.ts",
     "build": "bun src/build.ts",
-    "typecheck": "tsc",
-    "format": "prettier -w ."
+    "test": "bun test",
+    "typecheck": "bun check",
+    "format": "bun fmt"
   },
   "devDependencies": {
-    "@shikijs/markdown-it": "^4.6.1",
-    "@types/bun": "^1.4.5",
-    "@types/markdown-it": "^14.2.0",
-    "@types/markdown-it-footnote": "^3.0.4",
-    "markdown-it": "^15.1.0",
-    "markdown-it-footnote": "^4.1.0",
-    "prettier": "^3.10.3",
-    "shiki": "^4.6.1",
-    "typescript": "^7.0.2"
+    "@types/bun": "^1.4.5"
   }
 }
